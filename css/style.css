@@ -1,0 +1,332 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+body{
+    background-color: rgb(222, 214, 204);
+}
+.header{
+    width: 1110px;
+    height: 500px;
+    background-color: white;
+    border-radius: 15px;
+    margin: auto;
+    position: relative;
+}
+.header_img{
+    width: 100%;
+    height: 100%;
+}
+.header_parda{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 25px;
+}
+.header_parda_title{
+    width: 322px;
+    font-size: 50px;
+    font-weight: 700;
+    color: #464748;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-left: 62px;
+}
+.header_parda_text{
+    color: #696868;
+    font-size: 16px;
+    font-weight: 400;
+    width: 314px;
+    margin-left: 62px;
+}
+.header_parda_btn{
+    width: 211px;
+    height: 33px;
+    background-color: #2A86B1;
+    border-radius: 30px;
+    border: #2A86B1;
+    font-size: 16px;
+    font-weight: 400;
+    color: #FFFFFF;
+    margin-left: 62px;
+    transition: 1s;
+}
+
+.main{
+    width: 100%;
+    margin-top: 26px;
+}
+.main_company_cards{
+    max-width: 1140px;
+    padding: 0 15px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+.main_company_card{
+    width: 255px;
+    height: 338px;
+    border-radius: 15px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.header_parda_btnn{
+    width: 211px;
+    height: 33px;
+    background-color: #2A86B1;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #FFFFFF;
+    transition: 1s;
+}
+
+
+.icons{
+    margin-top: 59px;
+    margin-bottom: 70px;
+    color: #3fA5D5;
+}
+.main_company_card_title{
+    font-size: 20px;
+    font-weight: 700;
+    color: #2A86B1;
+}
+.main_company_info{
+    max-width: 1140px;
+    padding: 0 15px;
+    margin: 48px auto;
+    display: flex;
+    justify-content: space-between;
+}
+.company_info_card_txt{
+    width: 825px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.company_info_card_txt_title{
+    font-size: 20px;
+    font-weight: 700;
+    color: #686868;
+}
+.company_info_card_txt_text{
+    font-size: 16px;
+    font-weight: 400;
+    color: #545454;
+    padding: 15px;
+    border-radius: 8px;
+    background-color: white;
+}
+.company_info_card_worker{
+    width: 255px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.company_info_card_worker_title{
+    font-size: 20px;
+    font-weight: 700;
+    color: #686868;
+    margin-bottom: 8px;
+}
+.company_info_card_worker_card{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 255px;
+    padding: 8px;
+    background-color: white;
+    border-radius: 8px;
+}
+.company_info_card_worker_card_img{
+    width: 55px;
+    height: 55px;
+}
+.company_info_card_worker_card_image{
+     width: 55px;
+    height: 55px;
+    border-radius: 50%;
+}
+.company_info_card_worker_card_txt{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 155px;
+}
+.company_info_card_worker_card_title{
+    font-size: 17px;
+    font-weight: 400;
+    color: #323232;
+}
+.company_info_card_worker_card_text{
+    font-size: 14px;
+    font-weight: 300;
+    color: #000000;
+}
+
+footer{
+    width: 100%;
+    height: 140px;
+    background-color: #3FA5D5;
+    display: flex;
+    justify-content: center;
+}
+.container{
+    max-width: 1140px;
+    width: 100%;
+    padding: 0 15px;
+    height: 100%;
+}
+.footer_cards{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+.footer_logo{
+    font-size: 50px;
+    font-weight: 700;
+    color: white;
+}
+.footer_card{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.footer_card_phone{
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+}
+.footer_card_email{
+      font-size: 18px;
+    font-weight: 400;
+    color: white;
+}
+
+/* --- SIDEBAR STYLES --- */
+
+/* Asosiy sahifa kontentini sidebar to'sib qo'ymasligi uchun padding beramiz */
+body {
+    padding-left: 80px;
+    transition: padding-left 0.4s ease;
+}
+
+/* Sidebar boshlang'ich yopiq holati */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 80px; 
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 0;
+    box-shadow: 4px 0 15px rgba(0, 0, 0, 0.03);
+    transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: hidden;
+    z-index: 9999;
+}
+
+/* Sichqoncha ustiga kelganda (Hover) kengayishi */
+.sidebar:hover {
+    width: 240px;
+}
+
+/* Logo qismi */
+.sidebar_top {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    transition: justify-content 0.4s;
+}
+.sidebar:hover .sidebar_top {
+    justify-content: flex-start;
+    padding-left: 28px;
+}
+.sidebar_logo {
+    font-size: 26px;
+    color: #2A86B1;
+}
+
+.sidebar_menu {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar_link {
+    display: flex;
+    align-items: center;
+    color: #686868;
+    width: 100%;
+    text-decoration: none;
+    white-space: nowrap; /* Matn pastga tushib ketmasligini ta'minlaydi */
+    transition: color 0.3s ease;
+}
+
+.sidebar_link:hover {
+    color: #2A86B1;
+}
+
+.sidebar_icon {
+    font-size: 32px;
+    min-width: 80px;
+    text-align: center;
+    color: #2A86B1;
+}
+
+.sidebar_text {
+    font-size: 16px;
+    font-weight: 500;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(-10px);
+    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
+    color: #2A86B1;
+}
+
+.sidebar:hover .sidebar_text {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+    transition-delay: 0.15s; 
+}
+
+.sidebar_bottom {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    transition: justify-content 0.4s;
+}
+.sidebar:hover .sidebar_bottom {
+    justify-content: flex-start;
+    padding-left: 20px;
+}
+
+.sidebar_avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid #e0e0e0;
+}
